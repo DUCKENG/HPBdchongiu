@@ -391,7 +391,7 @@ function openLetter() {
 
 // Sửa lại checkPassword để chỉ hiện bức thư, chưa hiện nội dung
 function checkPassword() {
-    if (display.value === '31012007') {
+    if (display.value === '30012007') {
         calculatorScreen.style.display = 'none';
         birthdayScreen.style.display = 'block';
 
